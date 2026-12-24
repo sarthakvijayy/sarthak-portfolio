@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 html, body, #root {
-  background: #04060f;
+  background: #09090b;
   margin: 0;
   padding: 0;
 }
